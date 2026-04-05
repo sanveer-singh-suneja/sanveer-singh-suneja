@@ -44,7 +44,7 @@ Autonomous agent that watches stocks 24/7, scores headlines with FinBERT, detect
 
 ---
 
-### 🛰️ Land Price Prediction via Satellite Imagery
+### 🛰️ AeroPrice - Land Price Prediction via Satellite Imagery
 > Personal project — solo end-to-end pipeline
 
 Regression model using NDVI/NBVI vegetation indices and geo-proximity features (schools, hospitals). Full pipeline: raw satellite ingestion → spatial feature engineering → model training → evaluation.
