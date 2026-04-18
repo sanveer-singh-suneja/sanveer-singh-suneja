@@ -3,7 +3,7 @@
 
 [![Open to Internships](https://img.shields.io/badge/Open%20to-Internships-0C447C?style=flat-square&labelColor=E6F1FB)](mailto:sanveersingh.ss4@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sardaar--sanveer--singh-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/sardaar-sanveer-singh)
-[![GitHub](https://img.shields.io/badge/GitHub-sanveer--singhsuneja-181717?style=flat-square&logo=github)](https://github.com/sanveer-singh-suneja)
+[![GitHub](https://img.shields.io/badge/GitHub-sanveer--singh--suneja-181717?style=flat-square&logo=github)](https://github.com/sanveer-singh-suneja)
 [![HackMol 7.0](https://img.shields.io/badge/HackMol%207.0-NIT%20Jalandhar-7F77DD?style=flat-square&labelColor=EEEDFE)](https://github.com/Simarbir2112006/pulseai-hackmol)
 
 ---
